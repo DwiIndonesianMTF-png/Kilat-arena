@@ -1,0 +1,6 @@
+{
+  "name": "Kilat Arena",
+  "description": "Game arcade 2D super ringan dan responsif tanpa lag dengan mekanik menghindar, mengumpul inti energi, dan dash kilat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
